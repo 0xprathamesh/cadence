@@ -1,0 +1,698 @@
+.practiceStudio {
+  & {
+    --purple: #145e4a;
+    --border: #dedfd9;
+    background: #f5f5f0;
+    color: #202921;
+  }
+  header {
+    background: #fbfcf8;
+  }
+  nav {
+    height: 66px;
+    max-width: 1280px;
+    padding: 0 4.5%;
+  }
+  .logo,
+  .primary {
+    background: #124e40;
+    box-shadow: none;
+  }
+  .logo {
+    border-radius: 50%;
+    width: 34px;
+    height: 34px;
+  }
+  .user span {
+    background: #dbeade;
+    color: #254d3e;
+  }
+  strong {
+    font-size: 22px;
+  }
+  main {
+    width: min(1152px, 91%);
+    margin: 32px auto 60px;
+  }
+  h1 {
+    font:
+      400 clamp(34px, 3.3vw, 46px)/1.1 Georgia,
+      serif;
+    letter-spacing: -0.05em;
+  }
+  h2 {
+    font-size: 20px;
+    letter-spacing: -0.035em;
+    font-weight: 650;
+  }
+  .sub,
+  p,
+  .tabs button,
+  .hint,
+  small {
+    color: #656e67;
+  }
+  .heading {
+    margin-bottom: 24px;
+  }
+  .sub {
+    font-size: 15px;
+  }
+  .primary:hover {
+    background: #0c4235;
+    color: white;
+  }
+  button {
+    border-radius: 8px;
+  }
+  button:hover {
+    background: #f0f4ed;
+    color: #155643;
+  }
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #237961;
+    outline-offset: 2px;
+  }
+  .card,
+  .stage {
+    border-radius: 17px;
+    box-shadow: 0 2px 3px #152c1a03;
+  }
+  .planner {
+    display: grid;
+    grid-template-columns: minmax(0, 1.53fr) minmax(360px, 1fr);
+    gap: 22px;
+  }
+  .left,
+  .right {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .planner fieldset,
+  .launch {
+    padding: 24px 26px;
+    margin: 0;
+    gap: 16px;
+  }
+  .sectionTitle,
+  .mix footer,
+  .stat,
+  .roundTitle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .textlink {
+    font-size: 13px;
+    padding: 4px;
+    color: #146149;
+  }
+  .textlink svg {
+    width: 15px;
+  }
+  .pair {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 16px;
+  }
+  .hint {
+    font-size: 12px;
+    font-weight: 400;
+    float: right;
+  }
+  .brief input,
+  .brief textarea,
+  select {
+    border: 1px solid #d7dbd5;
+    border-radius: 8px;
+    padding: 0 12px;
+    font:
+      400 14px "DM Sans Variable",
+      sans-serif;
+    width: 100%;
+    color: #202921;
+  }
+  .brief input,
+  .brief textarea,
+  .brief select {
+    display: block;
+    margin-top: 7px;
+    height: 40px;
+  }
+  .brief textarea {
+    padding: 10px 12px;
+    line-height: 1.5;
+    min-height: 82px;
+    resize: vertical;
+  }
+  select {
+    appearance: auto;
+  }
+  .drop {
+    position: relative;
+    display: block;
+  }
+  .drop svg {
+    position: absolute;
+    right: 11px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 16px;
+    pointer-events: none;
+  }
+  .drop select {
+    appearance: none;
+    padding-right: 35px;
+  }
+  select:hover,
+  .segments button:hover {
+    border-color: #577766;
+  }
+  .mix .drop select {
+    height: 31px;
+    font-size: 13px;
+    border-color: var(--border);
+  }
+  .bar,
+  .weights {
+    display: flex;
+    gap: 4px;
+  }
+  .bar i,
+  .weights i {
+    box-shadow: none;
+    background: #196250;
+  }
+  .bar i {
+    height: 8px;
+    border-radius: 3px;
+  }
+  .weights i {
+    display: inline-block;
+    margin-right: 6px;
+  }
+  .bar i:nth-child(2),
+  .weights label:nth-child(2) i {
+    background: #8da968;
+  }
+  .bar i:nth-child(3),
+  .weights label:nth-child(3) i {
+    background: #d4a350;
+  }
+  .bar i:nth-child(4),
+  .weights label:nth-child(4) i {
+    background: #797db3;
+  }
+  .weights {
+    gap: 12px;
+  }
+  .weights label {
+    flex: 1;
+    min-width: 0;
+    font-size: 13px;
+  }
+  .weights label div {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    color: #6a746e;
+    font-weight: 400;
+  }
+  .weights input {
+    height: 37px;
+    width: 100%;
+    border: none;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 580;
+    color: #202921;
+  }
+  .weights small {
+    margin-top: 5px;
+    font-weight: 400;
+    justify-content: start;
+  }
+  .mix footer {
+    font-weight: 400;
+    font-size: 12px;
+    color: #616963;
+  }
+  .invalid,
+  .launch [role="alert"] {
+    color: #a24223 !important;
+  }
+  .planner .stage:not(.full) {
+    height: auto;
+    min-height: 405px;
+    flex: 1;
+  }
+  .stage {
+    background: radial-gradient(
+      ellipse at 50% 40%,
+      #22584b,
+      #0b312e 52%,
+      #092723 90%
+    );
+  }
+  .stage:before {
+    pointer-events: none;
+  }
+  .controls {
+    bottom: 5%;
+  }
+  .controls button {
+    width: 44px;
+    height: 44px;
+  }
+  .identity {
+    color: #bdcdc4;
+    top: 65%;
+  }
+  .stage .choose-profile {
+    font-size: 24px;
+  }
+  .launch {
+    padding-top: 20px;
+  }
+  .launch .segments {
+    gap: 6px;
+    margin-top: 12px;
+  }
+  .launch .primary,
+  .notes .primary {
+    width: 100%;
+  }
+  .launch p {
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .launch p svg {
+    width: 16px;
+  }
+  .launch small {
+    text-align: center;
+    line-height: 1.5;
+    margin: 10px auto 0;
+  }
+  .segments .selected,
+  .picker .person[aria-pressed="true"] {
+    background: #edf5ec;
+    border-color: #34765b;
+    color: #12543f;
+  }
+  .picker .person span {
+    background: #ddece2;
+  }
+  .roundTitle {
+    font-size: 14px;
+    color: #15624a;
+    font-weight: 650;
+  }
+  .roundTitle span {
+    font-weight: 400;
+    color: #616963;
+  }
+  progress {
+    width: 100%;
+    height: 7px;
+    accent-color: #18674f;
+    margin: 10px 0 18px;
+  }
+  .sessionGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .scroll p {
+    white-space: pre-wrap;
+    font-size: 15px;
+  }
+  .scroll {
+    min-height: 115px;
+  }
+  .coding {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .coding select {
+    max-width: 140px;
+    height: 34px;
+  }
+  .coding small {
+    margin: 0;
+  }
+  .codeRound form {
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+  .codeRound form textarea {
+    display: block;
+    width: 100%;
+    height: 170px;
+    padding: 15px;
+    font:
+      14px/1.55 ui-monospace,
+      monospace;
+    background: #142623;
+    color: #e1f3e7;
+    resize: vertical;
+    border-radius: 10px;
+  }
+  .codeRound form button {
+    width: 100%;
+    margin-top: 10px;
+  }
+  .codeRound {
+    height: auto;
+    min-height: 620px;
+    max-height: 850px;
+  }
+  .notes {
+    align-self: start;
+    max-height: 75vh;
+    overflow: auto;
+  }
+  .stat {
+    padding: 10px 0;
+    font-size: 13px;
+    border-top: 1px solid var(--border);
+  }
+  .notes .secondary {
+    margin-top: 20px;
+  }
+  .dialog label select {
+    margin: 8px 0;
+  }
+  @media (max-width: 900px) {
+    .planner,
+    .sessionGrid {
+      grid-template-columns: 1fr;
+    }
+    main {
+      max-width: 680px;
+    }
+    .planner .stage:not(.full) {
+      min-height: 355px;
+    }
+    .planner fieldset,
+    .launch {
+      padding: 20px;
+    }
+    .notes {
+      max-height: none;
+    }
+  }
+  @media (max-width: 560px) {
+    main {
+      margin-top: 24px;
+    }
+    h1 {
+      font-size: 27px;
+    }
+    .heading .secondary {
+      position: static;
+      white-space: nowrap;
+    }
+    .heading .sub {
+      font-size: 13px;
+    }
+    .heading .end {
+      max-width: 98px;
+    }
+    .pair {
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+    }
+    .weights {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .hint {
+      font-size: 11px;
+    }
+    .planner fieldset,
+    .launch,
+    .transcript {
+      padding: 16px;
+    }
+    h2 {
+      font-size: 17px;
+    }
+    .planner label,
+    .textlink {
+      font-size: 12px;
+    }
+    .textlink {
+      gap: 1px;
+    }
+    .drop select,
+    .brief input {
+      font-size: 13px;
+      padding-left: 8px;
+    }
+    .sessionGrid .stage:not(.full) {
+      height: 280px;
+    }
+    .sessionGrid .identity {
+      top: 62%;
+    }
+    .sessionGrid .controls {
+      bottom: 3%;
+    }
+    .sessionGrid .controls button {
+      width: 37px;
+      height: 37px;
+    }
+    .roundTitle {
+      font-size: 13px;
+    }
+    .stage .choose-profile {
+      font-size: 21px;
+    }
+  }
+  .actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .actions button {
+    color: #155843;
+    font-size: 13px;
+  }
+  .brief [role="status"] {
+    color: #145e4a;
+    font-size: 13px;
+  }
+  .heard {
+    padding: 12px;
+    background: #eff5ed;
+    color: #244f3c;
+    border-radius: 10px;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+  .heard .actions {
+    margin-top: 5px;
+  }
+}
+
+.practiceStudio {
+  --purple: var(--accent);
+  --border: var(--line);
+  background: transparent;
+  color: var(--ink);
+  width: 92%;
+  max-width: 1220px;
+  margin: 30px auto 68px;
+  font-size: 14px;
+}
+.practiceStudio main {
+  margin: 0;
+  width: 100%;
+  max-width: none;
+}
+.practiceStudio .studioNav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 22px;
+}
+.practiceStudio .tabs {
+  position: static;
+  transform: none;
+  gap: 20px;
+}
+.practiceStudio .tabs button {
+  padding: 13px 4px;
+  font-size: 14px;
+}
+.practiceStudio button {
+  box-shadow: none;
+}
+.practiceStudio .chosen:after {
+  height: 2px;
+}
+.practiceStudio .heading h1 {
+  font:
+    560 clamp(28px, 3vw, 40px)/1.12 "DM Sans Variable",
+    sans-serif;
+  letter-spacing: -0.05em;
+}
+.practiceStudio .heading {
+  align-items: center;
+}
+.practiceStudio .practiceIntro {
+  background: #e7efe5;
+  border-radius: 18px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  padding: 28px 32px;
+}
+.practiceStudio .practiceIntro .voiceprint {
+  position: absolute;
+  z-index: -1;
+  inset: 0 -8% 0 auto;
+  width: 50%;
+  height: 100%;
+  color: var(--accent);
+  mask-image: linear-gradient(to right, transparent, #0009);
+}
+.practiceStudio .practiceIntro .sub {
+  max-width: 460px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.practiceStudio .card,
+.practiceStudio .stage {
+  border-radius: 15px;
+}
+.practiceStudio .bar {
+  height: auto;
+}
+.practiceStudio .identity {
+  display: block;
+  border: none;
+  padding: 0;
+}
+.practiceStudio .pair {
+  align-items: start;
+}
+.practiceStudio .brief label,
+.practiceStudio .mix label {
+  display: block;
+}
+.practiceStudio label {
+  font-weight: 560;
+}
+.practiceStudio .postingSelect {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 15px 22px;
+}
+.practiceStudio .postingSelect select {
+  height: 40px;
+  text-overflow: ellipsis;
+}
+.practiceStudio .primary {
+  background: var(--accent);
+  border-radius: 8px;
+}
+.practiceStudio .primary:hover {
+  background: #0c392c;
+}
+.practiceStudio .controls {
+  flex-wrap: nowrap;
+}
+.practiceStudio .stage canvas {
+  width: 100%;
+  height: 100%;
+}
+.practiceStudio .brief :is(input, .drop, textarea) {
+  margin-top: 7px;
+}
+.practiceStudio .heading .secondary {
+  position: static;
+}
+.practiceStudio .row {
+  flex-wrap: nowrap;
+}
+.practiceStudio .row button {
+  white-space: normal;
+}
+@media (max-width: 1140px) {
+  .practiceStudio .planner,
+  .practiceStudio .sessionGrid {
+    grid-template-columns: 1fr;
+  }
+  .practiceStudio main {
+    max-width: 710px;
+    margin: auto;
+  }
+  .practiceStudio .studioNav {
+    max-width: 710px;
+    margin-inline: auto;
+  }
+}
+@media (max-width: 700px) {
+  .practiceStudio {
+    margin-top: 10px;
+  }
+  .practiceStudio .practiceIntro {
+    padding: 20px;
+    gap: 14px;
+  }
+  .practiceStudio .practiceIntro .voiceprint {
+    opacity: 0.3;
+  }
+  .practiceStudio .postingSelect {
+    grid-template-columns: 1fr;
+    gap: 9px;
+    padding: 16px;
+  }
+  .practiceStudio .heading {
+    flex-wrap: wrap;
+  }
+  .practiceStudio .heading h1 {
+    font-size: 26px;
+  }
+  .practiceStudio .heading .sub {
+    font-size: 13px;
+  }
+  .practiceStudio .planner .pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .practiceStudio .planner .sectionTitle button {
+    white-space: normal;
+  }
+  .practiceStudio .textlink {
+    max-width: 46%;
+  }
+}
+
+.practiceStudio .mix footer b {
+  white-space: nowrap;
+}
+.practiceStudio .launch p {
+  margin: 14px 0;
+}
+.practiceStudio .stage .choose-profile {
+  white-space: nowrap;
+}

@@ -1,0 +1,30 @@
+name: cadence
+services:
+  db:
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: cadence
+      POSTGRES_USER: cadence_owner
+      POSTGRES_PASSWORD: ${PG_SECRET:?Run npm run provision}
+    ports: ["127.0.0.1:55439:5432"]
+    volumes: ["cadence-db:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cadence_owner -d cadence"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  cache:
+    image: redis:latest
+    restart: unless-stopped
+    command: ["redis-server","--requirepass","${CACHE_SECRET:?Run npm run provision}","--appendonly","no","--save","","--maxmemory","192mb","--maxmemory-policy","volatile-lru"]
+    ports: ["127.0.0.1:56389:6379"]
+    volumes: ["cadence-cache:/data"]
+    healthcheck:
+      test: ["CMD","redis-cli","-a","${CACHE_SECRET}","ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+volumes:
+  cadence-db:
+  cadence-cache:

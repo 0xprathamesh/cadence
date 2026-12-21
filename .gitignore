@@ -1,0 +1,15 @@
+node_modules
+dist
+.env*
+!.env.example
+
+.cadence/
+dist-preview
+
+.DS_Store
+*.log
+*.db*
+*.sqlite*
+*.pem
+*.key
+coverage/

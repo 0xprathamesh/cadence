@@ -1,0 +1,765 @@
+.journey,
+.answers {
+  margin: auto;
+  width: min(90%, 1080px);
+  padding: 76px 0;
+  text-align: center;
+}
+.switcher {
+  width: fit-content;
+  margin: 30px auto;
+  padding: 5px;
+  background: #e9eee7;
+  border-radius: 40px;
+  gap: 3px;
+}
+.switcher button {
+  border: none;
+  background: none;
+  box-shadow: none;
+  color: var(--sub);
+  border-radius: 40px;
+}
+.switcher [aria-pressed="true"] {
+  background: white;
+  box-shadow: 0 2px 5px #25375920;
+  color: #192720;
+}
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: left;
+  margin: 45px 0;
+  gap: 50px;
+}
+.steps article {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+.steps span {
+  font: italic 25px Georgia;
+  color: var(--accent);
+}
+.steps h3 {
+  font-size: 22px;
+  margin: 24px 0 10px;
+}
+.steps p,
+.answers p {
+  font-size: 16px;
+}
+.answers {
+  max-width: 740px;
+  text-align: left;
+}
+.answers h2 {
+  text-align: center;
+  margin-bottom: 36px;
+}
+.answers details {
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 22px 0;
+  border-radius: 0;
+}
+.answers summary {
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  cursor: pointer;
+}
+.answers details[open] svg {
+  transform: rotate(45deg);
+}
+.answers p {
+  margin-top: 12px;
+}
+.landing footer {
+  padding: 32px 0;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line);
+  gap: 24px;
+}
+.landing footer .logo {
+  margin-right: auto;
+}
+.boardTitle p,
+.postingTitle p {
+  font-size: 16px;
+  margin-top: 12px;
+}
+.jobIntro h1,
+.postingTitle h1 {
+  font-size: clamp(34px, 3.6vw, 50px);
+}
+.jobIntro h1 {
+  margin: 20px 0;
+}
+.jobIntro b {
+  font-size: 17px;
+}
+.jobIntro .avatar {
+  background: #fff;
+  color: var(--accent);
+}
+.roleFacts {
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  color: var(--sub);
+}
+.roleFacts svg {
+  margin-right: 4px;
+}
+.roleCopy {
+  padding: 24px 10px;
+  max-width: 78ch;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+.roleCopy h2,
+.guide h2 {
+  font-size: 23px;
+  letter-spacing: -0.035em;
+}
+.roleCopy h3 {
+  font-size: 18px;
+  margin: 28px 0 10px;
+}
+.roleCopy p,
+.roleCopy li {
+  color: #46514f;
+  line-height: 1.74;
+  margin: 10px 0;
+}
+.roleCopy ul,
+.roleCopy ol {
+  padding-left: 21px;
+}
+.roleCopy .skills span {
+  font-size: 14px;
+  padding: 6px 12px;
+  background: var(--mint);
+  color: var(--accent);
+}
+.roleLayout .guide {
+  margin-top: 12px;
+  border-radius: 18px;
+  gap: 18px;
+  box-shadow: 0 7px 22px #25375909;
+}
+.guide svg {
+  color: var(--accent);
+}
+.guide p {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+#application {
+  scroll-margin: 20px;
+}
+.composer {
+  grid-template-columns: minmax(265px, 0.72fr) minmax(0, 1.45fr);
+}
+.composer .card {
+  border-radius: 16px;
+}
+.composer button.primary {
+  min-height: 50px;
+}
+.composer .draftAssist h2 {
+  font-size: 25px;
+  letter-spacing: -0.04em;
+}
+.composer .draftAssist textarea {
+  background: #ffffffe8;
+}
+.composer .draftAssist p,
+.composer .draftAssist small {
+  color: var(--sub);
+}
+.composer .card h2 em {
+  background: var(--mint);
+  color: var(--accent);
+}
+.jobPreview {
+  width: min(1050px, 96vw);
+  max-height: 92dvh;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  color: inherit;
+}
+.jobPreview[open] {
+  display: flex;
+  flex-direction: column;
+}
+.jobPreview::backdrop {
+  background: #0d213980;
+  backdrop-filter: blur(4px);
+}
+.previewBar {
+  justify-content: space-between;
+  padding: 15px 24px;
+  box-shadow: 0 0 12px #24405a19;
+}
+.previewScroll {
+  overflow: auto;
+  padding: 24px;
+}
+body:has(.jobPreview[open]) {
+  overflow: hidden;
+}
+@media (max-width: 1050px) {
+  .composer {
+    grid-template-columns: 1fr;
+  }
+  .composer .draftAssist {
+    position: static;
+    max-height: none;
+  }
+}
+@media (max-width: 760px) {
+  .steps {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  .steps h3 {
+    margin: 10px 0;
+  }
+  .journey,
+  .answers {
+    padding: 42px 0;
+  }
+  .switcher button {
+    padding: 10px;
+    font-size: 13px;
+  }
+  .landing footer .logo {
+    width: 100%;
+  }
+  .roleLayout {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+  .roleLayout .guide {
+    order: -1;
+    position: static;
+    max-height: none;
+  }
+  .roleCopy {
+    padding-inline: 2px;
+  }
+  .previewScroll,
+  .previewBar {
+    padding: 14px;
+  }
+}
+.answers summary:after {
+  content: none;
+}
+.guide .primary svg {
+  color: inherit;
+}
+:root {
+  --ink: #152e25;
+  --sub: #586961;
+  --accent: #115440;
+  --cream: #d6f69b;
+  --line: #dbe2d9;
+  --mint: #e6f1e9;
+  color: var(--ink);
+  background: #f8f9f5;
+}
+header {
+  background: #f8f9f5;
+}
+.wrap,
+.landing {
+  max-width: 1190px;
+  width: 89%;
+  margin: auto;
+}
+.landing footer,
+.switcher,
+.roleFacts,
+.guide > div,
+.previewBar,
+.opening,
+.sampleTitle,
+.sampleControls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.landing footer {
+  justify-content: space-between;
+}
+.intro {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr 1fr;
+  gap: 6%;
+  padding: clamp(52px, 6vw, 95px) 0;
+}
+.intro h1 {
+  font-size: clamp(48px, 6vw, 84px);
+  line-height: 1.01;
+  font-weight: 540;
+  letter-spacing: -0.066em;
+}
+.intro h1 i {
+  color: var(--accent);
+  font-style: italic;
+  letter-spacing: -0.063em;
+}
+.introCopy p {
+  max-width: 460px;
+  margin: 26px 0 30px;
+  font-size: clamp(16px, 1.35vw, 19px);
+  line-height: 1.56;
+}
+.intro .btn,
+.journey .btn {
+  padding: 14px 21px;
+  font-size: 15px;
+  gap: 18px;
+}
+.intro .row {
+  gap: 12px;
+}
+.conversation {
+  background:
+    radial-gradient(ellipse at 83% 20%, #206446, transparent 65%), #0c372c;
+  color: #fafdf5;
+  overflow: hidden;
+  border-radius: 24px;
+  padding: clamp(22px, 2.5vw, 38px) 0;
+  box-shadow:
+    inset 0 0 0 1px #0827101f,
+    0 12px 32px -20px #032d1f60;
+}
+.conversation > *:not(svg) {
+  margin-inline: clamp(22px, 2.6vw, 38px);
+}
+.sampleTitle {
+  font-size: 14px;
+  font-weight: 550;
+  gap: 9px;
+}
+.sampleTitle svg {
+  color: var(--cream);
+  width: 21px;
+  height: 21px;
+}
+.sampleTitle span {
+  margin-left: auto;
+  color: #d1e6d9;
+  font-size: 13px;
+  font-weight: 400;
+}
+.voiceprint {
+  width: 100%;
+  height: auto;
+  display: block;
+  color: var(--cream);
+}
+.lineCopy b {
+  font-size: 14px;
+  color: var(--cream);
+  font-weight: 550;
+}
+.lineCopy p {
+  font-size: clamp(20px, 1.8vw, 25px);
+  color: white;
+  letter-spacing: -0.027em;
+  line-height: 1.36;
+  min-height: 4.1em;
+  margin-top: 10px;
+}
+.sampleControls {
+  margin-top: 24px;
+  gap: 9px;
+}
+.sampleControls span {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: #dfefdd;
+}
+.sampleControls div {
+  display: flex;
+  flex: 1;
+  gap: 4px;
+  margin-inline: 10px;
+}
+.sampleControls i {
+  background: #ffffff30;
+  flex: 1;
+  height: 3px;
+  border-radius: 5px;
+}
+.sampleControls .played {
+  background: var(--cream);
+}
+.sampleControls button {
+  padding: 10px;
+  border-radius: 40px;
+  border: 1px solid #ffffff55;
+  background: transparent;
+  color: white;
+}
+.sampleControls button:hover {
+  background: #ffffff21;
+}
+.openings,
+.journey,
+.answers {
+  border-top: 1px solid var(--line);
+  padding: 46px 0;
+}
+.openings h2,
+.journey h2,
+.answers h2 {
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 550;
+  letter-spacing: -0.05em;
+}
+.openings .heading {
+  margin-bottom: 16px;
+}
+.opening {
+  padding: 20px 0;
+  gap: 18px;
+}
+.opening + .opening {
+  border-top: 1px solid var(--line);
+}
+.opening div {
+  flex: 1;
+}
+.opening h3,
+.positions h3 {
+  font-size: 19px;
+}
+.opening p {
+  margin-top: 2px;
+}
+.opening:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.opening svg {
+  height: 21px;
+  width: 21px;
+}
+.journey {
+  width: 100%;
+  padding-block: 72px;
+}
+.switcher {
+  width: fit-content;
+  justify-content: center;
+  gap: 2px;
+}
+.journey .btn {
+  width: fit-content;
+  margin: auto;
+}
+.answers {
+  width: 100%;
+  padding-bottom: 80px;
+}
+.landing footer {
+  gap: 24px;
+}
+.boardTitle,
+.postingTitle,
+.jobIntro {
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  background: #e7efe5;
+  border-radius: 18px;
+  padding: clamp(25px, 3vw, 44px);
+  padding-right: 34%;
+}
+.boardTitle h1,
+.jobIntro h1,
+.postingTitle h1 {
+  font-size: clamp(32px, 3.55vw, 48px);
+  letter-spacing: -0.055em;
+  font-weight: 560;
+}
+.boardTitle :is(.btn, .link) {
+  margin-top: 20px;
+  width: fit-content;
+}
+:is(.boardTitle, .postingTitle, .jobIntro) .voiceprint {
+  position: absolute;
+  z-index: -1;
+  color: var(--accent);
+  width: 50%;
+  height: 100%;
+  right: -8%;
+  top: 0;
+  mask-image: linear-gradient(to right, transparent, #000 48%);
+}
+.draftAssist.card.sticky {
+  background: #e7efe5;
+  border-color: var(--line);
+}
+.roleLayout .guide,
+.composer .card {
+  border-radius: 14px;
+}
+.resultCount {
+  margin: 0 0 13px;
+  color: var(--sub);
+  font-size: 14px;
+}
+.resultCount .icon {
+  padding: 0;
+  color: var(--accent);
+}
+.page-jobs .filters {
+  margin: 25px 0;
+}
+.page-jobs .filters :is(input, select) {
+  height: 46px;
+  font-size: 14px;
+}
+.positions .skills span,
+.roleCopy .skills span {
+  background: var(--mint);
+  color: var(--accent);
+  padding: 5px 10px;
+  font-size: 13px;
+  border-radius: 6px;
+}
+@media (max-width: 1000px) {
+  .intro {
+    gap: 4%;
+  }
+  .intro .btn {
+    gap: 10px;
+    padding: 13px;
+  }
+  .lineCopy p {
+    min-height: 5.45em;
+  }
+  .sampleTitle span {
+    font-size: 12px;
+  }
+  .landing {
+    width: 92%;
+  }
+}
+@media (max-width: 790px) {
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding: 44px 0;
+  }
+  .intro h1 {
+    font-size: clamp(44px, 10vw, 66px);
+  }
+  .introCopy p {
+    margin: 20px 0 24px;
+  }
+  .introCopy {
+    max-width: 550px;
+  }
+  .conversation .voiceprint {
+    height: clamp(124px, 35vw, 185px);
+  }
+  .conversation {
+    border-radius: 18px;
+  }
+  .lineCopy p {
+    font-size: 19px;
+  }
+  .landing footer {
+    gap: 16px;
+  }
+  .journey,
+  .answers,
+  .openings {
+    padding: 38px 0;
+  }
+  .boardTitle,
+  .postingTitle,
+  .jobIntro {
+    padding: 24px;
+    padding-right: 20%;
+  }
+  :is(.boardTitle, .postingTitle, .jobIntro) .voiceprint {
+    width: 48%;
+    height: 150px;
+    top: -15px;
+    right: -19%;
+    opacity: 0.72;
+  }
+  .jobIntro .roleFacts {
+    margin-right: -16%;
+  }
+  .page-jobs .filters select {
+    font-size: 12px;
+  }
+  .opening > span:not(.avatar) {
+    display: none;
+  }
+  .bar nav {
+    justify-content: space-between;
+    gap: 5px;
+  }
+}
+@media (max-width: 430px) {
+  .intro .btn {
+    font-size: 14px;
+    padding: 12px;
+    gap: 7px;
+  }
+  .sampleTitle {
+    font-size: 13px;
+  }
+  .sampleTitle span {
+    font-size: 11px;
+  }
+  .introCopy p {
+    font-size: 16px;
+  }
+  .boardTitle p,
+  .postingTitle p {
+    font-size: 14px;
+  }
+  .landing footer {
+    font-size: 13px;
+  }
+  .switcher {
+    gap: 0;
+  }
+  .bar nav a {
+    font-size: 12px;
+  }
+}
+@media (max-width: 360px) {
+  .sampleTitle span {
+    display: none;
+  }
+  .switcher button {
+    font-size: 12px;
+    padding: 9px;
+  }
+  .intro .row {
+    gap: 6px;
+  }
+  .intro .btn {
+    padding: 10px;
+    font-size: 13px;
+  }
+}
+.conversation .voiceprint {
+  height: clamp(156px, 16vw, 215px);
+}
+@media (max-width: 790px) {
+  .conversation .voiceprint {
+    height: clamp(124px, 35vw, 185px);
+  }
+}
+.stageList {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.stageList button {
+  font-size: 13px;
+  background: transparent;
+  box-shadow: none;
+  padding: 7px 11px;
+  border-radius: 20px;
+}
+.stageList button:hover {
+  background: white;
+}
+.stageList button[aria-pressed="true"] {
+  background: var(--accent);
+  color: white;
+}
+.stageList span {
+  font-variant-numeric: tabular-nums;
+  opacity: 0.8;
+}
+.stageCell small {
+  margin-top: 5px;
+}
+.stageCell .tag {
+  white-space: normal;
+}
+.page-dashboard .stats {
+  margin-bottom: 4px;
+}
+.page-dashboard .stats button {
+  gap: 9px;
+}
+.page-dashboard .columns {
+  grid-template-columns: 1.4fr 1.15fr 1.26fr 0.68fr 0.68fr 0.56fr 16px;
+}
+.page-dashboard .list[aria-busy="true"] {
+  opacity: 0.7;
+}
+.evidenceSearch {
+  background: #f1f6ef;
+}
+.evidenceSearch h2 svg {
+  height: 22px;
+  width: 22px;
+  margin-right: 4px;
+  color: var(--accent);
+}
+.evidenceSearch form input {
+  flex: 1;
+  min-width: 120px;
+}
+.evidenceSearch .row:not(form) button {
+  font-size: 13px;
+  padding: 6px 10px;
+  white-space: normal;
+}
+.evidenceSearch div:empty {
+  display: none;
+}
+.excerpt {
+  margin: 12px 0;
+  padding: 9px 15px;
+  border-left: 3px solid #8bb59e;
+  background: #f7faf6;
+  overflow-wrap: anywhere;
+}
+.excerpt b {
+  font-size: 12px;
+  color: var(--accent);
+}
+.excerpt p {
+  white-space: pre-wrap;
+  color: var(--ink);
+}
+@media (max-width: 790px) {
+  .page-dashboard .columns {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .stageCell {
+    grid-column: 3;
+    grid-row: 1;
+    text-align: right;
+  }
+  .stageCell small {
+    display: block;
+  }
+  .page-dashboard .heading select {
+    flex: 1;
+  }
+  .page-dashboard .search {
+    width: 100%;
+  }
+}
